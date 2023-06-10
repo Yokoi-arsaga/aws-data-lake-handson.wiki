@@ -158,3 +158,4 @@ cat name.public.gpg.base64
 ```hcl
 pgp_key = "mQGiBGSDCcgRBA..."
 ```
+## 4 Administrator権限のユーザーでterrafoorm apply
