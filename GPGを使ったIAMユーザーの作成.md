@@ -159,10 +159,12 @@ cat name.public.gpg.base64
 pgp_key = "mQGiBGSDCcgRBA..."
 ```
 ## 4 Administrator権限のユーザーでterraform apply
-```
+```zsh
+# Administrator権限のあるユーザーでアクセス
 export AWS_ACCESS_KEY_ID=xxxx
 export AWS_SECRET_ACCESS_KEY=xxxxxxx
 aws sts get-caller-identity --query Account --output text
+
 terraform plan
 terraform apply
 ```
