@@ -158,4 +158,11 @@ cat name.public.gpg.base64
 ```hcl
 pgp_key = "mQGiBGSDCcgRBA..."
 ```
-## 4 Administrator権限のユーザーでterrafoorm apply
+## 4 Administrator権限のユーザーでterraform apply
+```
+export AWS_ACCESS_KEY_ID=xxxx
+export AWS_SECRET_ACCESS_KEY=xxxxxxx
+aws sts get-caller-identity --query Account --output text
+terraform plan
+terraform apply
+```
